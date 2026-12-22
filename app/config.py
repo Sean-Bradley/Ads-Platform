@@ -10,4 +10,4 @@ APP_PORT = int(os.getenv("APP_PORT", 8000))
 
 DEBUG = APP_ENV == "development"
 
-DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./ads.db")
+DATABASE_URL = os.getenv("DATABASE_URL", default=None)
